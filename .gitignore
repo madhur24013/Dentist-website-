@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-qa/
+qa-media/
+# media-cache/ holds the self hosted photos and video after npm run localize. Commit it.
+src/scripts/*.generated.js
+*.log
+.DS_Store
+# Never commit live booking settings or data
+src/php/api/config.php
+src/php/api/data/*.sqlite*
