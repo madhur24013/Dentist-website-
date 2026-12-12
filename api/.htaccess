@@ -1,0 +1,13 @@
+# Only the public endpoints may be called directly. lib.php, mail.php, config.php and
+# schedule.php are included by them and can never be opened from a browser.
+Options -Indexes
+<FilesMatch "\.(php)$">
+  Require all denied
+</FilesMatch>
+<FilesMatch "^(slots|days|book|cancel|cron)\.php$">
+  Require all granted
+</FilesMatch>
+<IfModule mod_headers.c>
+  Header always set X-Robots-Tag "noindex"
+  Header always set Cache-Control "no-store"
+</IfModule>

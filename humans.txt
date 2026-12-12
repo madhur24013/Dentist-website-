@@ -1,0 +1,8 @@
+/* TEAM */
+Design and development: ScaleUP Digital
+
+/* SITE */
+Clinic: Dr. Mahajan's Advanced Dental Clinic
+Last update: 2026-12-09
+Standards: HTML5, CSS3, ES2020
+Components: GSAP, Lenis, Plus Jakarta Sans, Phosphor Icons
